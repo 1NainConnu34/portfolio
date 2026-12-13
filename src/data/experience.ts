@@ -3,15 +3,15 @@ import { l } from '@/i18n';
 
 export const experiences: Experience[] = [
   {
-    date: l('Septembre/Octobre 2026 — Février 2027', 'September/October 2026 — February 2027'),
+    date: l('Mars 2027 — Septembre 2027', 'March 2027 — September 2027'),
     role: l(
-      'Recherche de stage à temps partiel (lundi au mercredi)',
-      'Looking for a part-time internship (Monday to Wednesday)'
+      'Recherche d\'un stage',
+      'Looking for an internship'
     ),
     company: l('En cours', 'Ongoing'),
     description: l(
-      'Recherche active d\'un stage à temps partiel de développeur web, mobile ou logiciel de 5-6 mois.',
-      'Actively looking for a 5-6 month part-time internship as a web, mobile or software developer.'
+      'Recherche active d\'un stage de développeur web, mobile ou logiciel de 6 mois.',
+      'Actively looking for a 6 month internship as a web, mobile or software developer.'
     ),
   },
   {
