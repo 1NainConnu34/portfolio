@@ -9,10 +9,29 @@ import myRpgVideo from '@/assets/projects/my_rpg_FINAL.mp4';
 import nanoTekspiceImg from '@/assets/projects/nano_tekspice.png';
 import plazzaVideo from '@/assets/projects/plazza_FINAL.mp4';
 import raytracerImg from '@/assets/projects/raytracer.png';
+import tinymbImg from '@/assets/projects/tinymb.webp';
 import rtypeVideo from '@/assets/projects/rtype_FINAL.mp4';
 import zappyVideo from '@/assets/projects/zappy_FINAL.mp4';
 
 export const projects: Project[] = [
+  {
+    id: 'tinymb',
+    title: 'TinyMB',
+    description: l(
+      "Instrument de musique électronique polyrythmique : séquenceur à cercles et synthés dans un boîtier sur Raspberry Pi. Firmware C++ avec moteur audio modulaire (oscillateurs FM, filtres, LFO, effets) et interface LVGL pilotée par encodeurs.",
+      'Polyrhythmic electronic music instrument: a circle-based sequencer and its synths in one Raspberry Pi box. C++ firmware with a modular audio engine (FM oscillators, filters, LFO, effects) and an encoder-driven LVGL interface.'
+    ),
+    technologies: [
+      l('C++'),
+      l('LVGL'),
+      l('Raspberry Pi'),
+      l('DSP / Audio'),
+      l('IPC'),
+      l('CMake'),
+    ],
+    media: { type: 'image', src: tinymbImg },
+    link: 'https://tiny-mb.com',
+  },
   {
     id: 'deadlockdle',
     title: 'Deadlockdle',
